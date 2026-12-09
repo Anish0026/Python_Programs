@@ -1,4 +1,4 @@
-#Modifying the exixting key-value pair
+#Modifying the existing key-value pair
 student_info={
     "name":"Anish Senapti",
     "age":21,
