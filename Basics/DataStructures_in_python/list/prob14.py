@@ -1,0 +1,2 @@
+# write a program that combines the values in two lists using list comprihension. Combine only those values of a list of a list that are multiples of values in the first list.
+print([(x,y) for x in [10,20,30,50] for y in [35,40,55,60] if x%y==0 or y%x==0])
