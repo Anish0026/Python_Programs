@@ -1,2 +1,2 @@
 # Python_Programs
-There I keep all my python programs(Basics, Intermediate, Advance and Projects)
+Here I keep all my python programs (Basics, Advanced and Projects)
